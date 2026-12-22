@@ -1,7 +1,16 @@
+# IMPORTS
+
+from card import Card
+from deck import Deck
+
+# CONSTANTS
+
+FILEPATH = "decklists.txt"
+
 # FUNCTION DEFINITIONS
 
 """
-The function 'getDecklists' reads 'decklists.txt' and produces a list of decklists (2D list),
+The function 'getDecklists' reads the text file and produces a list of decklists (2D list),
 where each list contains four elements:
 
 - Name
@@ -16,7 +25,7 @@ def getDecklists():
     decklists = []
     currentDecklist = [] # Temporary store while appending sections to a decklist
 
-    with open("decklists.txt", "r") as decklistsFile:
+    with open(FILEPATH, "r") as decklistsFile:
 
         """ 
         My terminal fails to render the 'é' character in 'Pokémon' correctly, so I used the 
@@ -34,7 +43,7 @@ def getDecklists():
 
 """
 The function 'addDecklist' takes a new decklist as a paramter (String) and its name (String),
-appending it to the 'decklists.txt' text file.
+appending it to the text file.
 """
 
 def addDecklist(newDecklist,name):
@@ -42,7 +51,7 @@ def addDecklist(newDecklist,name):
     # We can only add the decklist if its name is unique, because it acts as the 'primary key'
 
     if isNameUnique(name):
-        with open("decklists.txt", "a") as decklistsFile:
+        with open(FILEPATH, "a") as decklistsFile:
             # By appending, the new decklist is written at the end of the text file
             decklistsFile.write("\n\nName: " + name + "\n\n" + newDecklist)
 
@@ -80,14 +89,11 @@ def removeDecklist(name):
 
     newDecklistsData = newDecklistsData.strip() # Remove trailing newlines
 
-    with open("decklists.txt","w") as decklistsFile:
+    with open(FILEPATH,"w") as decklistsFile:
         decklistsFile.write(newDecklistsData)
 
 # MAIN CODE
 
-# Commented the display of decklists so it can be re-used later
-
-"""
 decklists = getDecklists()
 count = 1 # Indicates the ordering of the decklists, incremented after each pass
 
@@ -98,6 +104,4 @@ for decklist in decklists:
         print(section + "\n")
 
     count += 1
-"""
 
-removeDecklist("Piper Lepine")
