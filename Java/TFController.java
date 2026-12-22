@@ -14,7 +14,7 @@ public class TFController {
 
         // CONSTANTS
 
-        this.FILEPATH = "decklists.txt";
+        this.FILEPATH = "PTCG-Statistics/decklists.txt";
     }
 
     /**

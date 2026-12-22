@@ -1,6 +1,6 @@
 Name: Andrew Hedrick Winning List
 
-Pok�mon: 19
+Pokémon: 19
 4 Dreepy TWM 128
 4 Drakloak TWM 129
 3 Dragapult ex TWM 130
@@ -16,7 +16,7 @@ Trainer: 32
 3 Boss's Orders MEG 114
 2 Crispin SCR 133
 1 Rosa's Encouragement POR 84
-4 Pok� Pad POR 81
+4 Poké Pad POR 81
 4 Crushing Hammer POR 71
 4 Buddy-Buddy Poffin TEF 144
 3 Night Stretcher ASC 196
@@ -32,7 +32,7 @@ Energy: 9
 
 Name: Diego Cassiraga Runner-Up List 
 
-Pok�mon: 22
+Pokémon: 22
 4 Abra MEG 54
 4 Kadabra MEG 55
 3 Alakazam MEG 56
@@ -50,7 +50,7 @@ Trainer: 32
 1 Lana's Aid TWM 155
 1 Eri TEF 146
 4 Buddy-Buddy Poffin TEF 144
-4 Pok� Pad POR 81
+4 Poké Pad POR 81
 3 Rare Candy MEG 125
 2 Enhanced Hammer TWM 148
 1 Sacred Ash DRI 168

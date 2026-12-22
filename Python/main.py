@@ -5,7 +5,7 @@ from deck import Deck
 
 # CONSTANTS
 
-FILEPATH = "decklists.txt"
+FILEPATH = "PTCG-Statistics/decklists.txt"
 
 # FUNCTION DEFINITIONS
 
